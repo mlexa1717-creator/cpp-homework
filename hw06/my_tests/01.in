@@ -1,0 +1,10 @@
+7 2 1 1
+src 0 0
+style 2 0
+api 2 1 src
+core 3 1 src
+extra 2 1 src
+docs 1 1 extra
+app 1 3 api core style
+src
+app

@@ -1,0 +1,5 @@
+TX 1 OK
+TX 2 OK
+ARCHIVE 2 1 2
+copy XYXY
+mark XY

@@ -1,0 +1,18 @@
+4 11 3
+3
+PUT rev7748 975497559754975
+CLONE rev7748 snapshot
+PUT index 9755
+COMMIT
+5
+PUT rev7748 97559755975
+PUT patch 69756
+APPEND rev7748 patch
+DROP patch
+DROP snapshot
+COMMIT
+3
+CLONE rev7748 draft
+APPEND draft draft
+DROP rev7748
+ABORT

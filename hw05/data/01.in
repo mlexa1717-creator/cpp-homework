@@ -1,0 +1,10 @@
+2 5 2
+3
+PUT note ABABX
+CLONE note copy
+PUT mark XY
+COMMIT
+2
+DROP note
+PUT copy XYXY
+COMMIT

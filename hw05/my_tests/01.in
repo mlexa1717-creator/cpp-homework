@@ -1,0 +1,12 @@
+4 10 2
+2
+PUT base ABC
+PUT draft OLD
+COMMIT
+5
+CLONE base draft
+PUT src DEFG
+PUT full ABCD
+APPEND draft src
+DROP src
+COMMIT

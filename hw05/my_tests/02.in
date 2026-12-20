@@ -1,0 +1,9 @@
+3 10 2
+2
+PUT alpha AAABBB
+PUT beta AAACCC
+COMMIT
+2
+CLONE alpha snapshot
+PUT alpha DDD
+COMMIT

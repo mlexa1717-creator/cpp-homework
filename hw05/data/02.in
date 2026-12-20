@@ -1,0 +1,18 @@
+3 3 4
+4
+PUT head AB
+PUT tail CABC
+APPEND head tail
+DROP tail
+COMMIT
+2
+CLONE head copy
+APPEND copy copy
+ABORT
+2
+DROP ghost
+PUT head Y
+COMMIT
+1
+PUT mark XY
+COMMIT

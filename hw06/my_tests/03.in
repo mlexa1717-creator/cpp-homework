@@ -1,0 +1,12 @@
+7 2 1 3
+src 0 0
+alpha 3 1 src
+beta 2 1 src
+gamma 2 1 beta
+omega 3 1 beta
+zeta 2 1 alpha
+package 1 1 omega
+src
+gamma
+package
+zeta
